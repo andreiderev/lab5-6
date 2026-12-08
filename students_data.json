@@ -1,0 +1,72 @@
+{
+    "student_1": {
+        "surname": "Коваленко",
+        "name": "Олександр",
+        "address": "вул. Соборна, 12",
+        "school": 10,
+        "grade": 7
+    },
+    "student_2": {
+        "surname": "Бондаренко",
+        "name": "Марія",
+        "address": "вул. Харківська, 45",
+        "school": 17,
+        "grade": 9
+    },
+    "student_3": {
+        "surname": "Шевченко",
+        "name": "Артем",
+        "address": "просп. Лушпи, 8",
+        "school": 10,
+        "grade": 8
+    },
+    "student_4": {
+        "surname": "Мельник",
+        "name": "Софія",
+        "address": "вул. Героїв Сумщини, 3",
+        "school": 12,
+        "grade": 7
+    },
+    "student_5": {
+        "surname": "Ткаченко",
+        "name": "Дмитро",
+        "address": "вул. Іллінська, 21",
+        "school": 10,
+        "grade": 10
+    },
+    "student_6": {
+        "surname": "Кравченко",
+        "name": "Анна",
+        "address": "вул. Петропавлівська, 64",
+        "school": 17,
+        "grade": 8
+    },
+    "student_7": {
+        "surname": "Олійник",
+        "name": "Максим",
+        "address": "вул. Козацький Вал, 5",
+        "school": 10,
+        "grade": 7
+    },
+    "student_8": {
+        "surname": "Савченко",
+        "name": "Вікторія",
+        "address": "вул. Троїцька, 19",
+        "school": 12,
+        "grade": 8
+    },
+    "student_9": {
+        "surname": "Лисенко",
+        "name": "Іван",
+        "address": "вул. Реміснича, 30",
+        "school": 17,
+        "grade": 7
+    },
+    "student_10": {
+        "surname": "Мороз",
+        "name": "Дарина",
+        "address": "вул. Набережна р. Стрілки, 14",
+        "school": 10,
+        "grade": 8
+    }
+}
